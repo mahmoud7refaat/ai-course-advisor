@@ -2,8 +2,6 @@
 
 A desktop chat app (Tkinter) that acts as a simple academic advisor. Ask about available courses, prices and instructors, or calculate a discount.
 
-![Screenshot](docs/screenshot.jpg)
-
 ## Features
 
 - Searches a local course file (`courses_data.txt`) with simple keyword retrieval
