@@ -1,0 +1,7 @@
+Python Basics | Category: Programming | Price: 2000$ | Discount: 10% | Instructor: Ahmed Ali
+
+AI Fundamentals | Category: AI | Price: 5000$ | Discount: 15% | Instructor: Mohamed Tarek
+
+Machine Learning | Category: AI | Price: 6000$ | Discount: 20% | Instructor: Sara Hassan
+
+Web Development | Category: Web | Price: 3500$ | Discount: 5% | Instructor: Omar Khaled
